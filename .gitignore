@@ -1,0 +1,20 @@
+# Arquivos temporarios e de bloqueio do KiCad
+*.lck
+_autosave-*
+*.bak
+*.000
+*-backups/
+*.kicad_prl
+
+# Saidas de fabricacao e plots (gerar sob demanda ou em release)
+gerbers/
+drill/
+*.gbr
+*.drl
+*.pos
+*.rpt
+*.pdf
+
+# Arquivos do sistema / editor
+Thumbs.db
+.DS_Store
